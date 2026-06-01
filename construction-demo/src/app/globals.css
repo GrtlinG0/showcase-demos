@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-steel: #1C2B3A;
+  --color-steel-mid: #243447;
+  --color-steel-light: #2C4057;
+  --color-orange: #F5A623;
+  --color-orange-dark: #D4891A;
+  --color-orange-light: #F7BC55;
+  --color-blueprint: #2C7EFF;
+  --color-blueprint-dark: #1A5FCC;
+  --color-concrete: #F2F4F6;
+  --color-concrete-mid: #E8EBED;
+  --color-iron: #4A5568;
+  --color-fog: #718096;
+  --color-white: #FFFFFF;
+  --color-near-black: #0F1923;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body, 'Work Sans', sans-serif);
+  background-color: #F2F4F6;
+  color: #1C2B3A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+  font-family: var(--font-heading, 'Space Grotesk', sans-serif);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.font-body {
+  font-family: var(--font-body, 'Work Sans', sans-serif);
+}
+
+.section-heading {
+  font-family: var(--font-heading, 'Space Grotesk', sans-serif);
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

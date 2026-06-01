@@ -1,0 +1,19 @@
+{
+  "name": "showcase-demos",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "restaurant-demo",
+    "accounting-demo",
+    "construction-demo",
+    "showcase"
+  ],
+  "scripts": {
+    "dev:restaurant": "npm run dev --workspace=restaurant-demo",
+    "dev:accounting": "npm run dev --workspace=accounting-demo",
+    "dev:construction": "npm run dev --workspace=construction-demo",
+    "dev:showcase": "npm run dev --workspace=showcase",
+    "build:all": "npm run build --workspaces",
+    "install:all": "npm install"
+  }
+}

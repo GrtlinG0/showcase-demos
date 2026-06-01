@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ember: #C84B31;
+  --color-ember-dark: #A33A23;
+  --color-ember-light: #E8765D;
+  --color-oak: #8B4A2F;
+  --color-amber: #D4A857;
+  --color-amber-light: #E8C87A;
+  --color-cream: #FEFAF5;
+  --color-cream-dark: #F5EDE0;
+  --color-espresso: #1C0A02;
+  --color-charcoal: #3D2B1F;
+  --color-warm-gray: #A89485;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body, 'Lato', sans-serif);
+  background-color: #FEFAF5;
+  color: #1C0A02;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+  font-family: var(--font-heading, 'Cormorant Garamond', serif);
+  line-height: 1.15;
+}
+
+.font-body {
+  font-family: var(--font-body, 'Lato', sans-serif);
+}
+
+.section-heading {
+  font-family: var(--font-heading, 'Cormorant Garamond', serif);
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.gold-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #D4A857, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
